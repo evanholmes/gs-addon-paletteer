@@ -11,6 +11,6 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "@google/clasp": "^2.4.2"
+    "@google/clasp": "^3.2.0"
   }
 }
